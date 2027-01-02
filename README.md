@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0202-happy-number) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0229-majority-element-ii) |
@@ -485,10 +488,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0455-assign-cookies) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0229-majority-element-ii) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anishrana-glitch/anish-leetcode-solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
